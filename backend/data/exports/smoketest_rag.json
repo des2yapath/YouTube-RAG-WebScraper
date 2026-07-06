@@ -1,0 +1,10 @@
+[
+  {
+    "video_id": "abc123",
+    "title": "Black Holes Explained",
+    "url": "https://youtu.be/abc123",
+    "start": 0.0,
+    "end": 23.0,
+    "text": "Welcome to this talk about black holes and general relativity. A black hole forms when a massive star collapses under its own gravity. The event horizon is the boundary beyond which nothing can escape, not even light. Stephen Hawking showed that black holes slowly emit radiation and can evaporate over time. This phenomenon is now called Hawking radiation."
+  }
+]

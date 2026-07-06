@@ -1,0 +1,11 @@
+# Optional, higher-quality backends. Install when you want them.
+
+# Faster approximate nearest-neighbour search (auto-detected when present)
+faiss-cpu>=1.8.0
+
+# Local semantic embeddings (set EMBEDDING_PROVIDER=sentence-transformers)
+sentence-transformers>=2.7.0
+
+# Google Gemini embeddings + generative answers
+# (set LLM_PROVIDER=gemini and/or EMBEDDING_PROVIDER=gemini, plus GEMINI_API_KEY)
+google-generativeai>=0.5.0

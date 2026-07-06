@@ -1,0 +1,28 @@
+[project]
+name = "youtube-rag-webscraper-backend"
+version = "0.1.0"
+description = "FastAPI backend for YouTube RAG WebScraper"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 90
+target-version = "py311"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["B008"]  # FastAPI uses callables (Depends/BackgroundTasks) in defaults
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+warn_unused_ignores = false
+disallow_untyped_defs = false
+exclude = ["tests/", "data/"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
