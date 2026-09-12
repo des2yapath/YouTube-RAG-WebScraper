@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# Env files - never commit these
+.env
+.env.local
+.env.*.local
+*.env
+
+# Local RAG data (indexed knowledge bases, exports)
+backend/data/
+
+# Cookies for yt-dlp - definitely never commit
+cookies.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.log.err
+
+# Local tooling
+.freebuff/
+.kilo/
